@@ -1,0 +1,6 @@
+{
+  "name": "UniPulse",
+  "description": "Student grade tracker, secure guardian messaging system, fee & invoice manager, and creative portfolio showcase combining Instagram and Behance for college campuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
